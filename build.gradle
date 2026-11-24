@@ -56,7 +56,13 @@ java {
 publishing {
     repositories {
         maven {
-            url System.getenv('SIMFORGE_REPO_WRITE_URL')
+            name = 'GitHubPackages'
+            url = uri('https://maven.pkg.github.com/alphakilo133/refdata-aircrafts')
+            credentials {
+                // a personal access token (classic) with the write:packages scope
+                username = System.getenv('GITHUB_PACKAGES_USER')
+                password = System.getenv('GITHUB_PACKAGES_TOKEN')
+            }
         }
     }
 
