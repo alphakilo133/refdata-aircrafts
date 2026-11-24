@@ -1,7 +1,7 @@
 {
   "icaoCode": "PC24",
   "manufacturer": "Pilatus",
-  "model": "PC-24",
+  "model": "PC24",
   "doc8643type": "L2J",
   "approachCategory": "B",
   "wakeTurbulenceCategory": "M",

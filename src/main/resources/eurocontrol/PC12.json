@@ -1,7 +1,7 @@
 {
   "icaoCode": "PC12",
   "manufacturer": "Pilatus",
-  "model": "PC-12",
+  "model": "PC12",
   "doc8643type": "L1T",
   "approachCategory": "A",
   "wakeTurbulenceCategory": "L",
