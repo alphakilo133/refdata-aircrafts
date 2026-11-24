@@ -1,10 +1,18 @@
 {
   "icaoCode": "TBM8",
+  "manufacturer": "Socata",
+  "model": "TBM 850",
+  "doc8643type": "L1T",
+  "approachCategory": "B",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 3400,
+  "takeoffDistance": 870,
   "takeoffV2Ias": 110,
   "climbToFL240Rate": 1100,
   "cruiseTas": 300,
   "cruiseCeiling": 31000,
   "maximumRange": 1520,
   "descentToFL100Rate": 1500,
-  "landingVatIas": 95
+  "landingVatIas": 95,
+  "landingDistance": 750
 }

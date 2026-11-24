@@ -1,10 +1,18 @@
 {
   "icaoCode": "F100",
+  "manufacturer": "Fokker",
+  "model": "100",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 43000,
+  "takeoffDistance": 1825,
   "takeoffV2Ias": 135,
   "climbToFL240Rate": 1500,
   "cruiseTas": 405,
   "cruiseCeiling": 35000,
   "maximumRange": 3100,
   "descentToFL100Rate": 3500,
-  "landingVatIas": 130
+  "landingVatIas": 130,
+  "landingDistance": 1350
 }

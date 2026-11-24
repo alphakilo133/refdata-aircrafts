@@ -1,10 +1,18 @@
 {
   "icaoCode": "H25B",
+  "manufacturer": "Hawker Beechcraft",
+  "model": "Hawker 800",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 11200,
+  "takeoffDistance": 1700,
   "takeoffV2Ias": 125,
   "climbToFL240Rate": 1500,
   "cruiseTas": 400,
   "cruiseCeiling": 41000,
   "maximumRange": 2190,
   "descentToFL100Rate": 2500,
-  "landingVatIas": 125
+  "landingVatIas": 125,
+  "landingDistance": 1200
 }

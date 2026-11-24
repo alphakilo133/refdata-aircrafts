@@ -12,14 +12,27 @@ targetCompatibility = '1.8'
 repositories {
     mavenCentral()
     mavenLocal()
+    // simforge libraries live in the repo (maven layout with poms); no external repo
     maven {
-        url 'https://mymavenrepo.com/repo/9k6aQjU4o2RPUv5zfolv/' // simforge repo read url
+        url uri('libs')
+    }
+}
+
+// the poms in libs/ ask for RELEASE of other simforge libraries: pin them to the versions in libs/
+configurations.all {
+    resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'net.simforge' && details.requested.name == 'simforge-commons') {
+            details.useVersion '1.2.0'
+        }
     }
 }
 
 dependencies {
-    implementation 'net.simforge:simforge-commons:latest.release'
-    implementation 'net.simforge:simforge-atmosphere:latest.release'
+    implementation 'net.simforge:simforge-commons:1.2.0'
+    implementation('net.simforge:simforge-atmosphere:1.1.0') {
+        // its pom asks for RELEASE of refdata-airports, which this library does not use
+        exclude group: 'net.simforge', module: 'refdata-airports'
+    }
 
     implementation 'ch.qos.logback:logback-classic:1.1.7'
     implementation 'com.google.guava:guava:21.0'

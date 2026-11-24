@@ -1,10 +1,18 @@
 {
   "icaoCode": "PC12",
+  "manufacturer": "Pilatus",
+  "model": "PC-12",
+  "doc8643type": "L1T",
+  "approachCategory": "A",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 4400,
+  "takeoffDistance": 700,
   "takeoffV2Ias": 110,
   "climbToFL240Rate": 700,
   "cruiseTas": 270,
   "cruiseCeiling": 30000,
   "maximumRange": 2000,
   "descentToFL100Rate": 1500,
-  "landingVatIas": 85
+  "landingVatIas": 85,
+  "landingDistance": 560
 }

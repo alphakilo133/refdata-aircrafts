@@ -1,0 +1,18 @@
+{
+  "icaoCode": "PC24",
+  "manufacturer": "Pilatus",
+  "model": "PC-24",
+  "doc8643type": "L2J",
+  "approachCategory": "B",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 8000,
+  "takeoffDistance": 1350,
+  "takeoffV2Ias": 115,
+  "climbToFL240Rate": 2500,
+  "cruiseTas": 440,
+  "cruiseCeiling": 45000,
+  "maximumRange": 1950,
+  "descentToFL100Rate": 2500,
+  "landingVatIas": 105,
+  "landingDistance": 770
+}
