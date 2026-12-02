@@ -1,0 +1,18 @@
+{
+  "icaoCode": "A337",
+  "manufacturer": "Airbus",
+  "model": "Beluga XL",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "H",
+  "mtow": 227000,
+  "takeoffDistance": 2900,
+  "takeoffV2Ias": 150,
+  "climbToFL240Rate": 2000,
+  "cruiseTas": 440,
+  "cruiseCeiling": 35000,
+  "maximumRange": 2300,
+  "descentToFL100Rate": 2500,
+  "landingVatIas": 140,
+  "landingDistance": 1800
+}

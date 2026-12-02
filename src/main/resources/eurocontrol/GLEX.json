@@ -1,10 +1,18 @@
 {
   "icaoCode": "GLEX",
+  "manufacturer": "Bombardier",
+  "model": "Global Express",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 43500,
+  "takeoffDistance": 1700,
   "takeoffV2Ias": 120,
   "climbToFL240Rate": 3000,
   "cruiseTas": 490,
   "cruiseCeiling": 51000,
   "maximumRange": 6300,
   "descentToFL100Rate": 2000,
-  "landingVatIas": 125
+  "landingVatIas": 125,
+  "landingDistance": 800
 }

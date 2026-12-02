@@ -1,0 +1,18 @@
+{
+  "icaoCode": "C68A",
+  "manufacturer": "Cessna",
+  "model": "680A Citation Latitude",
+  "doc8643type": "L2J",
+  "approachCategory": "B",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 13900,
+  "takeoffDistance": 1091,
+  "takeoffV2Ias": 118,
+  "climbToFL240Rate": 2300,
+  "cruiseTas": 440,
+  "cruiseCeiling": 45000,
+  "maximumRange": 2700,
+  "descentToFL100Rate": 2500,
+  "landingVatIas": 108,
+  "landingDistance": 756
+}

@@ -1,10 +1,18 @@
 {
   "icaoCode": "FA50",
+  "manufacturer": "Dassault",
+  "model": "Falcon 50",
+  "doc8643type": "L3J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 17600,
+  "takeoffDistance": 1400,
   "takeoffV2Ias": 120,
   "climbToFL240Rate": 2000,
   "cruiseTas": 480,
   "cruiseCeiling": 49000,
   "maximumRange": 3500,
   "descentToFL100Rate": 3000,
-  "landingVatIas": 130
+  "landingVatIas": 130,
+  "landingDistance": 700
 }

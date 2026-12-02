@@ -1,0 +1,18 @@
+{
+  "icaoCode": "C919",
+  "manufacturer": "COMAC",
+  "model": "C919",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 72500,
+  "takeoffDistance": 2000,
+  "takeoffV2Ias": 145,
+  "climbToFL240Rate": 2500,
+  "cruiseTas": 450,
+  "cruiseCeiling": 39000,
+  "maximumRange": 2200,
+  "descentToFL100Rate": 3000,
+  "landingVatIas": 138,
+  "landingDistance": 1600
+}

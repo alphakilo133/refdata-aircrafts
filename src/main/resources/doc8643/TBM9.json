@@ -1,6 +1,18 @@
 {
-  "icaoCode": "TEX2",
+  "icaoCode": "TBM9",
+  "manufacturer": "Daher",
+  "model": "TBM 930",
+  "doc8643type": "L1T",
+  "approachCategory": "A",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 3300,
+  "takeoffDistance": 720,
+  "takeoffV2Ias": 90,
+  "climbToFL240Rate": 1800,
   "cruiseTas": 310,
   "cruiseCeiling": 31000,
-  "maximumRange": 1700
+  "maximumRange": 1700,
+  "descentToFL100Rate": 2000,
+  "landingVatIas": 85,
+  "landingDistance": 740
 }

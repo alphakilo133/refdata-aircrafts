@@ -1,0 +1,18 @@
+{
+  "icaoCode": "P208",
+  "manufacturer": "Tecnam",
+  "model": "P2008",
+  "doc8643type": "L1P",
+  "approachCategory": "A",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 650,
+  "takeoffDistance": 250,
+  "takeoffV2Ias": 60,
+  "climbToFL240Rate": 900,
+  "cruiseTas": 112,
+  "cruiseCeiling": 14000,
+  "maximumRange": 690,
+  "descentToFL100Rate": 700,
+  "landingVatIas": 57,
+  "landingDistance": 300
+}

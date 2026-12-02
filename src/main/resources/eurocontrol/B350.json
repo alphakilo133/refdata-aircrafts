@@ -1,10 +1,18 @@
 {
   "icaoCode": "B350",
+  "manufacturer": "Beechcraft",
+  "model": "Super King Air 350",
+  "doc8643type": "L2T",
+  "approachCategory": "B",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 6800,
+  "takeoffDistance": 421,
   "takeoffV2Ias": 120,
   "climbToFL240Rate": 1000,
   "cruiseTas": 300,
   "cruiseCeiling": 35000,
   "maximumRange": 1800,
   "descentToFL100Rate": 1500,
-  "landingVatIas": 110
+  "landingVatIas": 110,
+  "landingDistance": 408
 }

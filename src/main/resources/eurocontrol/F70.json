@@ -1,10 +1,18 @@
 {
   "icaoCode": "F70",
+  "manufacturer": "Fokker",
+  "model": "Fokker 70",
+  "doc8643type": "L2J",
+  "approachCategory": "C",
+  "wakeTurbulenceCategory": "M",
+  "mtow": 41700,
+  "takeoffDistance": 1573,
   "takeoffV2Ias": 125,
   "climbToFL240Rate": 1500,
   "cruiseTas": 430,
   "cruiseCeiling": 35000,
   "maximumRange": 1100,
   "descentToFL100Rate": 3500,
-  "landingVatIas": 129
+  "landingVatIas": 129,
+  "landingDistance": 1274
 }

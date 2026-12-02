@@ -1,0 +1,18 @@
+{
+  "icaoCode": "B60T",
+  "manufacturer": "Beechcraft",
+  "model": "60 Royal Turbine Duke",
+  "doc8643type": "L2T",
+  "approachCategory": "B",
+  "wakeTurbulenceCategory": "L",
+  "mtow": 3500,
+  "takeoffDistance": 400,
+  "takeoffV2Ias": 95,
+  "climbToFL240Rate": 2000,
+  "cruiseTas": 270,
+  "cruiseCeiling": 30000,
+  "maximumRange": 625,
+  "descentToFL100Rate": 1500,
+  "landingVatIas": 95,
+  "landingDistance": 300
+}

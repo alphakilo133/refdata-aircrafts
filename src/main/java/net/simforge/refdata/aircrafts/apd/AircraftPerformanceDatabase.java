@@ -3,18 +3,16 @@ package net.simforge.refdata.aircrafts.apd;
 import com.google.common.base.Preconditions;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
+import lombok.extern.slf4j.Slf4j;
 import net.simforge.commons.io.IOHelper;
 import net.simforge.commons.legacy.BM;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.*;
 
+@Slf4j
 public class AircraftPerformanceDatabase {
-    private static final Logger logger = LoggerFactory.getLogger(AircraftPerformanceDatabase.class);
-
     private static final Map<String, Optional<AircraftPerformance>> data = new HashMap<>();
 
     private static final Map<String, String> erroneousMapping = loadErroneousMapping();
@@ -34,7 +32,7 @@ public class AircraftPerformanceDatabase {
             if (!loaded.isPresent()) {
                 String remappedIcaoCode = findInErroneousIcaoCodeMapping(icaoCode);
                 if (remappedIcaoCode != null) {
-                    logger.warn("Aircraft type '{}' will be remapped to '{}'", icaoCode, remappedIcaoCode);
+                    log.warn("Aircraft type '{}' will be remapped to '{}'", icaoCode, remappedIcaoCode);
                     loaded = getPerformance(remappedIcaoCode);
                 }
             }
@@ -71,11 +69,15 @@ public class AircraftPerformanceDatabase {
         BM.start("AircraftPerformanceDatabase.load#" + catalogue);
         try {
             InputStream is = AircraftPerformanceDatabase.class.getResourceAsStream("/" + catalogue + "/" + icaoCode + ".json");
+            if (is == null) {
+                log.warn("Unable to load data for type '{}' from catalogue '{}'", icaoCode, catalogue);
+                return Optional.empty();
+            }
             String json = IOHelper.readInputStream(is);
             Gson gson = new GsonBuilder().setPrettyPrinting().create();
             return Optional.of(gson.fromJson(json, AircraftPerformance.class));
         } catch (IOException e) {
-            logger.warn("Unable to load data for type '{}' from catalogue '{}'", icaoCode, catalogue);
+            log.warn("Unable to load data for type '{}' from catalogue '{}'", icaoCode, catalogue);
         } finally {
             BM.stop();
         }
@@ -94,7 +96,7 @@ public class AircraftPerformanceDatabase {
             });
             return result;
         } catch (IOException e) {
-            logger.error("Unable to load erroneous mapping", e);
+            log.error("Unable to load erroneous mapping", e);
             return new HashMap<>();
         }
     }
