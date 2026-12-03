@@ -3,7 +3,8 @@
 ####################################################################################################################
 
 version: "1.0"
-linter: qodana-jvm
+projectJDK: "17"
+linter: qodana-jvm-community
 profile:
   name: qodana.recommended
 include:
