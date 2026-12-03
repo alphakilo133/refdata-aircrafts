@@ -22,6 +22,7 @@ public class AircraftPerformanceDatabase {
         try {
             Preconditions.checkNotNull(icaoCode);
             icaoCode = icaoCode.toUpperCase();
+            // doing stupid thing
 
             Optional<AircraftPerformance> found = data.get(icaoCode);
             if (found != null) {
